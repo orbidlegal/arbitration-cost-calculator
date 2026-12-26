@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use @orbidlegal/arbitration-cost or its verified fee schedules, please cite Orbid Legal (Galaxias Inc.)."
+title: "Arbitration Cost Calculator: Zero-Dependency ICC, SIAC, HKIAC, and DIS Fee Engine, CLI, and Schedules"
+version: 1.0.0
+date-released: 2026-12-26
+license: MIT
+repository-code: "https://github.com/orbidlegal/arbitration-cost-calculator"
+url: "https://orbidlegal.com/tools/arbitration-cost/icc"
+authors:
+  - name: "Orbid Legal (Galaxias Inc.)"
+    website: "https://orbidlegal.com/"
+    email: "founders@orbidlegal.com"
+keywords:
+  - "arbitration"
+  - "icc"
+  - "siac"
+  - "hkiac"
+  - "dis"
+  - "arbitration cost calculator"
+  - "legaltech"
+  - "cli"
+  - "cross-border"
+references:
+  - type: software
+    title: "Orbid Legal Arbitration Cost Calculator (Interactive Web Tool)"
+    url: "https://orbidlegal.com/tools/arbitration-cost/icc"
+  - type: software
+    title: "Cross-Border Legal Playbooks"
+    url: "https://github.com/orbidlegal/cross-border-legal-playbooks"

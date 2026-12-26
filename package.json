@@ -1,0 +1,62 @@
+{
+  "name": "@orbidlegal/arbitration-cost",
+  "version": "1.0.0",
+  "description": "Zero-dependency ICC, SIAC, HKIAC, and DIS international arbitration cost calculator, CLI, and verified fee schedules.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Galaxias Inc. / Orbid Legal <founders@orbidlegal.com>",
+  "homepage": "https://orbidlegal.com/tools/arbitration-cost/icc",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/orbidlegal/arbitration-cost-calculator.git"
+  },
+  "bugs": {
+    "url": "https://github.com/orbidlegal/arbitration-cost-calculator/issues"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "main": "./src/index.mjs",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.mjs",
+      "default": "./src/index.mjs"
+    },
+    "./schedules.json": "./data/schedules.json",
+    "./package.json": "./package.json"
+  },
+  "bin": {
+    "arbitration-cost": "./bin/cli.mjs"
+  },
+  "files": [
+    "src",
+    "bin",
+    "data",
+    "README.md",
+    "LICENSE",
+    "SKILL.md",
+    "CITATION.cff"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "arbitration",
+    "icc",
+    "siac",
+    "hkiac",
+    "dis",
+    "legaltech",
+    "calculator",
+    "cli",
+    "typescript",
+    "cross-border",
+    "dispute-resolution",
+    "zero-dependency"
+  ]
+}

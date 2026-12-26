@@ -1,0 +1,50 @@
+{
+  "title": "Arbitration Cost Calculator: Zero-Dependency ICC, SIAC, HKIAC, and DIS Fee Engine, CLI, and Verified Schedules",
+  "upload_type": "software",
+  "publication_date": "2026-12-26",
+  "version": "1.0.0",
+  "description": "Zero-dependency Node.js ESM package, CLI, and machine-readable fee schedule dataset comparing institutional arbitration costs across SIAC (2025 Rules), HKIAC (2024 Rules with 2026 monetary updates; ad-valorem tiers intentionally null pending v1.1), ICC (2026 Scales with date-gated Appendix V expedited procedure thresholds), and DIS (2018 Rules / Annex 2 effective 1 March 2026). Maintained by Orbid Legal (operated by Galaxias Inc., United States). Commercial planning reference only; Galaxias Inc. is not a law firm and does not give legal advice.",
+  "creators": [
+    {
+      "name": "Orbid Legal (Galaxias Inc.)",
+      "affiliation": "Galaxias Inc., United States"
+    }
+  ],
+  "access_right": "open",
+  "license": "MIT",
+  "keywords": [
+    "international arbitration",
+    "ICC",
+    "SIAC",
+    "HKIAC",
+    "DIS",
+    "arbitration cost calculator",
+    "legaltech",
+    "cli",
+    "cross-border contracts",
+    "dispute resolution"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://orbidlegal.com/tools/arbitration-cost/icc",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://github.com/orbidlegal/arbitration-cost-calculator",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://github.com/orbidlegal/cross-border-legal-playbooks",
+      "relation": "references",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://orbidlegal.com/fixed-fee-cross-border-contract-review",
+      "relation": "references",
+      "scheme": "url"
+    }
+  ],
+  "notes": "Commercial planning reference only. Orbid Legal (operated by Galaxias Inc., United States) is not a law firm and does not give legal advice. Contact: founders@orbidlegal.com."
+}

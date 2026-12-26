@@ -1,0 +1,165 @@
+{
+  "schemaVersion": "1.0.0",
+  "package": "@orbidlegal/arbitration-cost",
+  "generatedDate": "2026-12-26",
+  "scopeNotice": "Commercial planning reference only. Orbid Legal (operated by Galaxias Inc., United States) is not a law firm and does not give legal advice. Confirm current institutional schedules and seats with independent licensed local counsel.",
+  "assumptions": {
+    "parties": 2,
+    "taxesIncluded": false,
+    "counselFeesIncluded": false,
+    "disputeAmountBoundsUsd": {
+      "min": 50000,
+      "max": 50000000
+    }
+  },
+  "referenceFxToUsd": {
+    "disclaimer": "Fixed planning reference exchange rates (USD per 1 unit of native currency) for transparent cross-institution comparison. Not live market quotes.",
+    "rates": {
+      "SGD": 0.75,
+      "HKD": 0.128,
+      "USD": 1.0,
+      "EUR": 1.08
+    }
+  },
+  "institutions": {
+    "siac": {
+      "id": "siac",
+      "code": "SIAC",
+      "name": "Singapore International Arbitration Centre",
+      "scheduleLabel": "SIAC Rules 2025",
+      "rulesEdition": "SIAC Rules, 7th edition, Schedule of Fees",
+      "effectiveDate": "2025-01-01",
+      "nativeCurrency": "SGD",
+      "filingFeeNative": 3000,
+      "filingFeeCredited": false,
+      "chinaInterimMeasuresEligible": false,
+      "officialUrl": "https://siac.org.sg/siac-rules-2025",
+      "adValoremStatus": "modeled",
+      "feeModel": "bracketed_base_plus_marginal",
+      "adminFeeTiers": [
+        { "upper": 100000, "base": 5000, "rate": 0 },
+        { "upper": 500000, "base": 5000, "rate": 0.0125 },
+        { "upper": 1000000, "base": 10000, "rate": 0.01 },
+        { "upper": 2000000, "base": 15000, "rate": 0.009 },
+        { "upper": 5000000, "base": 24000, "rate": 0.004 },
+        { "upper": 10000000, "base": 36000, "rate": 0.0024 },
+        { "upper": 50000000, "base": 48000, "rate": 0.0008 },
+        { "upper": 100000000, "base": 80000, "rate": 0.00036 }
+      ],
+      "tribunalPerArbitratorTiers": [
+        { "upper": 50000, "base": 5000, "rate": 0 },
+        { "upper": 100000, "base": 10000, "rate": 0 },
+        { "upper": 500000, "base": 10000, "rate": 0.0625 },
+        { "upper": 1000000, "base": 35000, "rate": 0.05 },
+        { "upper": 2000000, "base": 60000, "rate": 0.025 },
+        { "upper": 5000000, "base": 85000, "rate": 0.015 },
+        { "upper": 10000000, "base": 130000, "rate": 0.008 },
+        { "upper": 50000000, "base": 170000, "rate": 0.003 },
+        { "upper": 80000000, "base": 290000, "rate": 0.0015 }
+      ]
+    },
+    "hkiac": {
+      "id": "hkiac",
+      "code": "HKIAC",
+      "name": "Hong Kong International Arbitration Centre",
+      "scheduleLabel": "HKIAC 2024 Rules",
+      "rulesEdition": "HKIAC Administered Arbitration Rules 2024 (monetary changes for notices filed from 1 January 2026)",
+      "effectiveDate": "2026-01-01",
+      "nativeCurrency": "HKD",
+      "filingFeeNative": 10000,
+      "filingFeeCredited": false,
+      "chinaInterimMeasuresEligible": true,
+      "expeditedThresholdNative": 50000000,
+      "expeditedThresholdLabel": "HKD 50M (EP)",
+      "officialUrl": "https://www.hkiac.org/arbitration/rules-practice-notes/hkiac-administered-2024",
+      "adValoremStatus": "pending_v1_1",
+      "notes": "HKIAC's announcement confirms the HKD 10,000 registration fee and HKD 50M expedited procedure threshold. Full Schedule 1 and Schedule 3 ad-valorem admin and tribunal fee tiers are intentionally set to null pending line-by-line confirmation against the published fee table (planned for v1.1). Zero numbers are interpolated or estimated.",
+      "adminFeeTiers": null,
+      "tribunalFeeTiers": null
+    },
+    "icc": {
+      "id": "icc",
+      "code": "ICC",
+      "name": "ICC International Court of Arbitration",
+      "scheduleLabel": "ICC 2026 Scales",
+      "rulesEdition": "ICC Arbitration Rules 2026, Part II Arts. 1, 2 and 5, Appendix III Art. 1(1), and Appendix V Art. 1(3)-(4)",
+      "effectiveDate": "2026-06-01",
+      "nativeCurrency": "USD",
+      "filingFeeNative": 5000,
+      "filingFeeCredited": true,
+      "chinaInterimMeasuresEligible": true,
+      "officialUrl": "https://iccwbo.org/dispute-resolution/dispute-resolution-services/arbitration/rules-procedure/2026-arbitration-rules/",
+      "adValoremStatus": "modeled",
+      "feeModel": "progressive_marginal_maximum_scale",
+      "adminBase": 5000,
+      "adminFeeTiers": [
+        { "upper": 50000, "rate": 0 },
+        { "upper": 100000, "rate": 0.014535 },
+        { "upper": 200000, "rate": 0.02584 },
+        { "upper": 500000, "rate": 0.021375 },
+        { "upper": 1000000, "rate": 0.01539 },
+        { "upper": 2000000, "rate": 0.007486 },
+        { "upper": 5000000, "rate": 0.00437 },
+        { "upper": 30000000, "rate": 0.0025 },
+        { "upper": 50000000, "rate": 0.0009 }
+      ],
+      "tribunalMaxPerArbitratorTiers": [
+        { "upper": 50000, "rate": 0.1802 },
+        { "upper": 100000, "rate": 0.13568 },
+        { "upper": 200000, "rate": 0.07685 },
+        { "upper": 500000, "rate": 0.06837 },
+        { "upper": 1000000, "rate": 0.04028 },
+        { "upper": 2000000, "rate": 0.03604 },
+        { "upper": 5000000, "rate": 0.01391 },
+        { "upper": 10000000, "rate": 0.0091 },
+        { "upper": 30000000, "rate": 0.00241 },
+        { "upper": 50000000, "rate": 0.00228 }
+      ],
+      "expeditedProcedureThresholdsUsd": [
+        { "agreementDateFrom": "2017-03-01", "agreementDateTo": "2020-12-31", "thresholdUsd": 2000000 },
+        { "agreementDateFrom": "2021-01-01", "agreementDateTo": "2026-05-31", "thresholdUsd": 3000000 },
+        { "agreementDateFrom": "2026-06-01", "agreementDateTo": null, "thresholdUsd": 4000000 }
+      ]
+    },
+    "dis": {
+      "id": "dis",
+      "code": "DIS",
+      "name": "German Arbitration Institute (DIS)",
+      "scheduleLabel": "DIS 2018 Rules / Annex 2 (2026)",
+      "rulesEdition": "DIS 2018 Arbitration Rules, Annex 2 (applicable from 1 March 2026)",
+      "effectiveDate": "2026-03-01",
+      "nativeCurrency": "EUR",
+      "filingFeeNative": 0,
+      "filingFeeCredited": false,
+      "chinaInterimMeasuresEligible": false,
+      "expeditedThresholdLabel": "Annex 4",
+      "officialUrl": "https://www.disarb.org/en/tools-for-dis-proceedings/dis-rules",
+      "adValoremStatus": "modeled",
+      "feeModel": "bracketed_president_and_coarbitrator",
+      "adminFeeFormula": {
+        "upTo50000": "max(750, eur * 0.02)",
+        "upTo1000000": "1000 + (eur - 50000) * 0.01",
+        "over1000000": "min(50000, 10500 + (eur - 1000000) * 0.005)"
+      },
+      "coArbitratorFeeTiers": [
+        { "upper": 5000, "base": 950, "rate": 0 },
+        { "upper": 20000, "base": 1400, "rate": 0 },
+        { "upper": 50000, "base": 2800, "rate": 0 },
+        { "upper": 70000, "base": 3700, "rate": 0 },
+        { "upper": 100000, "base": 4700, "rate": 0 },
+        { "upper": 1000000, "base": 5500, "rate": 0.025 },
+        { "upper": 5000000, "base": 28000, "rate": 0.01 },
+        { "upper": 10000000, "base": 68000, "rate": 0.0045 },
+        { "upper": 50000000, "base": 90500, "rate": 0.00125 }
+      ],
+      "chairFeeTiersUpTo100000": [
+        { "upper": 5000, "base": 1250, "rate": 0 },
+        { "upper": 20000, "base": 1850, "rate": 0 },
+        { "upper": 50000, "base": 3650, "rate": 0 },
+        { "upper": 70000, "base": 4850, "rate": 0 },
+        { "upper": 100000, "base": 6150, "rate": 0 }
+      ],
+      "chairMultiplierOver100000": 1.3
+    }
+  }
+}
