@@ -2,6 +2,7 @@ cff-version: 1.2.0
 message: "If you use @orbidlegal/arbitration-cost or its verified fee schedules, please cite Orbid Legal (Galaxias Inc.)."
 title: "Arbitration Cost Calculator: Zero-Dependency ICC, SIAC, HKIAC, and DIS Fee Engine, CLI, and Schedules"
 version: 1.0.0
+doi: "10.5281/zenodo.25657812"
 date-released: 2026-12-26
 license: MIT
 repository-code: "https://github.com/orbidlegal/arbitration-cost-calculator"
