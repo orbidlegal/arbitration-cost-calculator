@@ -31,7 +31,7 @@
     "./package.json": "./package.json"
   },
   "bin": {
-    "arbitration-cost": "./bin/cli.mjs"
+    "arbitration-cost": "bin/cli.mjs"
   },
   "files": [
     "src",
